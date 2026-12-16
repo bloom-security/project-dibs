@@ -38,12 +38,7 @@ in the first 48 hours** of being published — a measure of how blindly these re
 |---|---|---|
 | **Agent skills** (`SKILL.md` + bundled scripts/manifests) | [`skill-rotsquatting/`](./skill-rotsquatting/) | Published — 11,830 flagged references |
 
-More surfaces from the research (Hugging Face Spaces & Models, AI-built sites, config files,
-public repos) are rolling out here over time.
-
-## The idea in one picture
-
-![A SKILL.md tells an agent to install example-utils; the package has a new owner; the agent runs a stranger's code as you](./skill-rotsquatting/thumbnail.png)
+More surfaces from the research will be rolled out here over time.
 
 ---
 
