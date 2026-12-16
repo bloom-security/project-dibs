@@ -14,16 +14,6 @@ names that can be claimed today.
 
 📖 **Read the write-up:** https://bloom.security/blog/skill-rotsquatting
 
-## What's in here
-
-| File | What it is |
-|---|---|
-| [`affected-skills.csv`](./affected-skills.csv) | Every flagged dangling reference found across public skill sources (repositories with ≥10 stars). 11,830 rows. |
-| `thumbnail.png` | The diagram above. |
-
-The CSV is a snapshot of the live appendix, which Bloom keeps updated:
-**[Google Sheet →](https://docs.google.com/spreadsheets/d/1hPtRuKkOTIoTnn9c8oFXjs67QYd3VVO7DiaOC6EzZ9g/edit?gid=1499414972#gid=1499414972)**
-
 ## The numbers
 
 - **11,830** flagged references across **9,432** unique skills, pointing at **5,328** unique rotted names.
