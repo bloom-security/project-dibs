@@ -1,0 +1,277 @@
+Reference Status,Reference Source,Instruction File,Repository stars,Rotted Reference Type,Rotted Reference Name
+Registerable,Link: page,ui/apps/chat/AGENTS.md (Repository: ggml-org/llama.cpp),138422,Domain,mdsvex.pngwk.com
+Protected by Bloom,Command: local package (the repository itself),AGENTS.md (Repository: justjavac/wechat-miniapp-radar),51131,npm package,miniprogram-radar
+Registerable,Link: page,README.md (Repository: activepieces/activepieces),25969,Domain,farag.tech
+Registerable,Link: page,README.md (Repository: activepieces/activepieces),25969,Hosted app name,i-nithin.netlify.app
+Registerable,Link: page,README.md (Repository: activepieces/activepieces),25969,Domain,steercampaign.com
+Registerable,Link: page,README.md (Repository: activepieces/activepieces),25969,Domain,www.anne-mariel.com
+Registerable,Link: page,README.md (Repository: activepieces/activepieces),25969,Domain,www.zidoary.com
+Registerable,Command: local package (the repository itself),CLAUDE.md (Repository: pycaret/pycaret),9878,PyPI package,pycaret-server
+Registerable,Link: page,CLAUDE.md (Repository: the-open-agent/openagent),5778,Domain,beego.vip
+Protected by Bloom,Command: local package (the repository itself),packages/petdex-cli/AGENTS.md (Repository: crafter-station/petdex),4410,npm package,petdex-cli
+Protected by Bloom,Command: local package (the repository itself),rewrite-javascript/rewrite/CLAUDE.md (Repository: openrewrite/rewrite),4036,npm package,rewrite-javascript-types
+Registerable,Link: API endpoint,AGENT.md (Repository: EchoMusicApp/Echo-Music),3121,Domain,api.flowneuroengine.com
+Registerable,Command: local package (the repository itself),source/geniesim_cli/AGENTS.md (Repository: AgibotTech/genie_sim),1934,PyPI package,geniesim
+Registerable,Command: local package (the repository itself),source/geniesim_cli/AGENTS.md (Repository: AgibotTech/genie_sim),1934,PyPI package,geniesim-assets
+Registerable,Command: local package (the repository itself),source/geniesim_cli/AGENTS.md (Repository: AgibotTech/genie_sim),1934,PyPI package,geniesim-cli
+Registerable,Command: local package (the repository itself),AGENTS.md (Repository: AgibotTech/genie_sim),1932,PyPI package,geniesim
+Registerable,Command: local package (the repository itself),AGENTS.md (Repository: AgibotTech/genie_sim),1932,PyPI package,geniesim-assets
+Protected by Bloom,Command: binary name is not a package,packages/dawcore-faust/CLAUDE.md (Repository: naomiaro/waveform-playlist),1701,npm package,faust2wam
+Registerable,Command: missing package,AGENTS.md (Repository: haiyangliu0/character-policy),1326,PyPI package,accelerateeinops
+Protected by Bloom,Command: local package (the repository itself),AGENTS.md (Repository: agent-sh/agentsys),1034,npm package,agentsys-dev
+Registerable,Link: page,CLAUDE.md (Repository: Pantheon-Security/medusa),1026,Domain,docs.medusa-security.dev
+Registerable,Link: page,CLAUDE.md (Repository: Pantheon-Security/medusa),1026,Domain,medusa-security.dev
+Protected by Bloom,Command: binary name is not a package,acceptance/AGENTS.md (Repository: Unstructured-IO/unstructured-api),964,npm package,acceptance-help
+Registerable,Command: missing package,.claude/commands/git/sc.md (Repository: alirezarezvani/claude-code-skill-factory),922,PyPI package,gitleaks
+Protected by Bloom,Command: missing package,AGENTS.md (Repository: Dong90/oh-my-taiyiforge),855,npm package,taiyi-forge-install
+Protected by Bloom,Command: binary name is not a package,packages/assets/AGENTS.md (Repository: porsche-design-system/porsche-design-system),741,npm package,serve-cdn
+Protected by Bloom,Command: binary name is not a package,CLAUDE.md (Repository: silviogutierrez/reactivated),741,npm package,start_vite
+Protected by Bloom,Command: local package (the repository itself),.cursor/rules/agent-facing-api.mdc (Repository: voxelize/voxelize),703,npm package,voxelize-agents
+Protected by Bloom,Command: local package (the repository itself),AGENTS.md (Repository: voxelize/voxelize),703,npm package,voxelize-agents
+Registerable,Link: page,CLAUDE.md (Repository: Sherlockouo/music),701,Domain,music.xtify.top
+Registerable,Link: page,packages/web-ui/CLAUDE.md (Repository: provos/ironcurtain),687,Domain,phosphor-icons.com
+Registerable,Command: missing package,python/AGENTS.md (Repository: nirholas/XActions),682,PyPI package,xeepy
+Protected by Bloom,Command: missing package,packages/forma/AGENTS.md (Repository: cuiyucheng0104-afk/beiming-engine),654,npm package,beiming-forma-3d
+Protected by Bloom,Command: binary name is not a package,packages/create-vue-lynx/template-common/AGENTS.md (Repository: Huxpro/vue-lynx),593,npm package,rspeedy
+Protected by Bloom,Command: local package (the repository itself),AGENTS.md (Repository: Automattic/studio),575,npm package,studio-capture
+Registerable,Command: local package (the repository itself),rock-tinker/src/tinker/cli/AGENTS.md (Repository: alibaba/ROCK),503,PyPI package,rock-tinker
+Protected by Bloom,Command: binary name is not a package,AGENTS.md (Repository: abap2UI5/abap2UI5),395,npm package,abaplint
+Protected by Bloom,Command: local package (the repository itself),CLAUDE.md (Repository: obra/superpowers-chrome),380,npm package,superpowers-chrome-mcp
+Registerable,Link: page,AGENTS.md (Repository: mataroablog/mataroa),374,Domain,mataroalocal.blog
+Protected by Bloom,Command: missing package,.claude/commands/design.md (Repository: openMF/mifos-mobile),369,npm package,stitch-ai-mcp
+Registerable,Link: page,CLAUDE.md (Repository: hyochan/expo-iap),347,Domain,docs.expo-iap.dev
+Protected by Bloom,Command: missing package,CLAUDE.md (Repository: vibe-log/vibe-log-cli),342,npm package,vibe-log-cl
+Protected by Bloom,Command: binary name is not a package,AGENTS.md (Repository: Azure-Samples/azure-search-openai-javascript),327,npm package,index-files
+Registerable,Command: binary name is not a package,CLAUDE.md (Repository: Unagi-cq/cdp-bridge-mcp),309,PyPI package,cdp-bridge-extension-path
+Protected by Bloom,Command: binary name is not a package,AGENTS.md (Repository: akumidv/tradingview-assistant-chrome-extension),299,npm package,akmon
+Registerable,Command: missing package,workflows/video-creator-workflow/AGENTS.md (Repository: nicepkg/ai-workflow),299,PyPI package,whisperkit
+Registerable,Command: missing package,.cursor/rules/setup-environment.mdc (Repository: danielvm-git/bigpowers),298,PyPI package,big-counter
+Protected by Bloom,Command: missing package,.cursor/rules/setup-environment.mdc (Repository: danielvm-git/bigpowers),298,npm package,big-counter
+Protected by Bloom,Command: missing package,AGENTS.md (Repository: once-ui-system/core),273,npm package,once-ui-init-agent
+Protected by Bloom,Command: binary name is not a package,packages/core/AGENTS.md (Repository: once-ui-system/core),272,npm package,once-ui-init-agent
+Protected by Bloom,Command: binary name is not a package,packages/core/AGENTS.md (Repository: once-ui-system/core),272,npm package,once-ui-validate-ai-code
+Registerable,"Command: missing repository, image or host",AGENTS.md (Repository: XiyaoWang0519/agent-call),271,Hosted app name,agent-call.fly.dev
+Registerable,Link: page,AGENTS.md (Repository: tada5hi/typeorm-extension),270,GitHub Pages site,rapiq.tada5hi.net
+Registerable,Command: local package (the repository itself),AGENTS.md (Repository: ZhuLinsen/alphaevo),266,PyPI package,alphaevo
+Registerable,Link: page,.github/copilot-instructions.md (Repository: SamErde/PowerShell),259,Domain,conventional-emoji-commits.site
+Registerable,"Command: missing repository, image or host",AGENTS.md (Repository: LintenAI/linten-docs),257,Registry domain,docker.linten.ai/lintenai/linten
+Registerable,Link: API endpoint,.claude/commands/redbeacon-config.md (Repository: jidouqie/redbeacon),255,Domain,aihub.jidouqie.com
+Registerable,Link: page,.cursor/rules/branch/bulk-update.mdc (Repository: dumblepy/nim-basolato),253,GitHub Pages site,itsumura-h.github.io
+Registerable,Command: missing package,CLAUDE.md (Repository: ayutaz/piper-plus),248,PyPI package,piper-train
+Registerable,Link: page,CLAUDE.md (Repository: southleft/story-ui),248,Hosted app name,app-production-16de.up.railway.app
+Registerable,Link: page,AGENTS.md (Repository: felipebarcelospro/igniter-js),240,Domain,igniterjs.com
+Registerable,Link: page,apps/sample-realtime-chat/AGENTS.md (Repository: felipebarcelospro/igniter-js),240,Domain,igniterjs.com
+Registerable,Link: page,apps/starter-bun-react-app/AGENTS.md (Repository: felipebarcelospro/igniter-js),240,Domain,igniterjs.com
+Registerable,Link: page,apps/starter-bun-rest-api/AGENTS.md (Repository: felipebarcelospro/igniter-js),240,Domain,igniterjs.com
+Registerable,Link: page,apps/starter-deno-rest-api/AGENTS.md (Repository: felipebarcelospro/igniter-js),240,Domain,igniterjs.com
+Registerable,Link: page,apps/starter-tanstack-start/AGENTS.md (Repository: felipebarcelospro/igniter-js),240,Domain,igniterjs.com
+Registerable,Link: page,GEMINI.md (Repository: felipebarcelospro/igniter-js),240,Domain,igniterjs.com
+Registerable,Link: page,packages/bot/AGENTS.md (Repository: felipebarcelospro/igniter-js),240,Domain,igniterjs.com
+Protected by Bloom,Command: missing package,AGENTS.md (Repository: Kayforkind/reimagine-it),219,npm package,reimagine-it-mcp
+Protected by Bloom,Command: binary name is not a package,.claude/rules/move.md (Repository: MystenLabs/deepbookv3),208,npm package,prettier-move
+Protected by Bloom,Command: missing package,CLAUDE.md (Repository: henryalouf/ruflow),207,npm package,claude-flow-codex
+Protected by Bloom,Command: binary name is not a package,CLAUDE.md (Repository: react-native-progress-view/progress-view),205,npm package,install-windows-test-app
+Protected by Bloom,Command: local package (the repository itself),.claude/commands/preview.md (Repository: devlint/GitWand),201,npm package,gitwand
+Protected by Bloom,Command: local package (the repository itself),.claude/commands/resolve.md (Repository: devlint/GitWand),201,npm package,gitwand
+Registerable,Command: missing package,AGENTS.md (Repository: mozilla/nss),201,PyPI package,git-cinnabar
+Protected by Bloom,Command: local package (the repository itself),.claude/commands/deploy/github.md (Repository: ruvnet/QuDAG),201,npm package,qudag-wasm
+Protected by Bloom,Command: local package (the repository itself),.claude/commands/deploy/npm.md (Repository: ruvnet/QuDAG),201,npm package,qudag-wasm
+Protected by Bloom,Command: missing package,.claude/commands/dev/tools.md (Repository: ruvnet/QuDAG),201,crates.io package,cargo-flamegraph
+Registerable,Link: page,AGENTS.md (Repository: walkframe/gridsheet),198,Domain,docs.gridsheet.dev
+Registerable,Link: page,.cursorrules (Repository: wasp-lang/vibe-coding-video),191,Domain,wasp-lang.com
+Protected by Bloom,Command: missing package,.github/instructions/mcp-testing-frameworks.md (Repository: adeze/raindrop-mcp),190,npm package,@trendyoltech/mcp-cli
+Protected by Bloom,Command: missing package,.cursor/rules/dev_workflow.mdc (Repository: skindhu/AI-TASK-MANAGER),190,npm package,claude-task-manager
+Protected by Bloom,Command: missing package,assets/.windsurfrules (Repository: skindhu/AI-TASK-MANAGER),190,npm package,claude-task-manager
+Registerable,Command: local package (the repository itself),CLAUDE.md (Repository: invana/invana),183,PyPI package,invana-neo4j
+Registerable,Link: page,.claude/agents/README.md (Repository: echoVic/blade-code),181,GitHub Pages site,openaitx.github.io
+Registerable,Command: missing package,AGENTS.md (Repository: equinor/neqsim),180,PyPI package,fluidmagic
+Protected by Bloom,Command: local package (the repository itself),AGENTS.md (Repository: wjgoarxiv/litgravity),177,npm package,litgravity
+Protected by Bloom,Command: local package (the repository itself),.claude/rules/surfaces.md (Repository: wlsdks/ontology-atlas),177,npm package,ontology-atlas
+Registerable,Command: local package (the repository itself),.cursor/rules/tirith-policies.mdc (Repository: StackGuardian/tirith),176,PyPI package,py-tirith
+Registerable,Command: missing package,CLAUDE.md (Repository: dgrauet/ltx-2-mlx),172,PyPI package,ltx-pipelines-mlx
+Registerable,Link: page,libraries/expo-iap/AGENTS.md (Repository: hyodotdev/openiap),172,Domain,docs.expo-iap.dev
+Registerable,Command: local package (the repository itself),.claude/commands/release.md (Repository: TimoLassmann/kalign),168,PyPI package,kalign
+Registerable,"Command: missing repository, image or host",AGENTS.md (Repository: ZhangShenao/harness9),164,GitHub account,harness9/harness9
+Registerable,"Command: missing repository, image or host",README.md (Repository: AratKruglik/claude-laravel),157,GitHub account,alexgritsworker/claude-laravel
+Registerable,Link: page,CLAUDE.md (Repository: Darkside138/DiscordSoundboard),152,Domain,jwtgenerator.com
+Protected by Bloom,Command: binary name is not a package,AGENTS.md (Repository: 1204244136/MDA),145,npm package,maa-tools
+Registerable,"Command: missing repository, image or host",AGENTS.md (Repository: inbrainfun/inbrain),142,GitHub account,inbrain-ai/inbrain
+Registerable,Link: API endpoint,packages/python/goldencheck/AGENTS.md (Repository: benseverndev-oss/goldenmatch),141,Hosted app name,goldencheck-mcp-production.up.railway.app
+Registerable,Link: API endpoint,packages/python/goldencheck/CLAUDE.md (Repository: benseverndev-oss/goldenmatch),141,Hosted app name,goldencheck-mcp-production.up.railway.app
+Registerable,Link: API endpoint,packages/python/goldenflow/AGENTS.md (Repository: benseverndev-oss/goldenmatch),141,Hosted app name,goldenflow-mcp-production.up.railway.app
+Registerable,Link: API endpoint,packages/python/goldenflow/CLAUDE.md (Repository: benseverndev-oss/goldenmatch),141,Hosted app name,goldenflow-mcp-production.up.railway.app
+Registerable,Link: API endpoint,packages/python/goldenmatch/AGENTS.md (Repository: benseverndev-oss/goldenmatch),141,Hosted app name,goldenmatch-mcp-production.up.railway.app
+Registerable,Link: API endpoint,packages/python/goldenmatch/CLAUDE.md (Repository: benseverndev-oss/goldenmatch),141,Hosted app name,goldenmatch-mcp-production.up.railway.app
+Registerable,Link: API endpoint,packages/python/goldenpipe/AGENTS.md (Repository: benseverndev-oss/goldenmatch),141,Hosted app name,goldenpipe-mcp-production.up.railway.app
+Registerable,Link: API endpoint,packages/python/goldenpipe/CLAUDE.md (Repository: benseverndev-oss/goldenmatch),141,Hosted app name,goldenpipe-mcp-production.up.railway.app
+Protected by Bloom,Command: binary name is not a package,CLAUDE.md (Repository: vasu31dev/playwright-ts-template),139,npm package,vasu-pw-setup
+Registerable,Link: page,CLAUDE.md (Repository: Jieice/ai-novel-writer),136,Domain,www.tianyanai.org
+Registerable,Command: missing package,.github/copilot-instructions.md (Repository: YDX-2147483647/best-of-typst),135,PyPI package,best-of-generator
+Registerable,Link: page,CLAUDE.md (Repository: CopilotKit/generative-ui-playground),134,Hosted app name,a2a-agent-production.up.railway.app
+Registerable,Link: page,CLAUDE.md (Repository: CopilotKit/generative-ui-playground),134,Hosted app name,frontend-production-456e.up.railway.app
+Registerable,Link: page,CLAUDE.md (Repository: CopilotKit/generative-ui-playground),134,Hosted app name,mcp-server-production-5419.up.railway.app
+Registerable,Command: local package (the repository itself),CLAUDE.md (Repository: gabuldev/auto-edit-video),128,PyPI package,auto-edit-video
+Protected by Bloom,Command: local package (the repository itself),templates/fabric-atlas/AGENTS.md (Repository: microsoft/awesome-rayfin),119,npm package,rayfin
+Registerable,"Command: missing repository, image or host",CLAUDE.md (Repository: ricneves-ai/flowgrammers-skills),118,GitHub account,ricardonevesbraga/flowgrammers-skills
+Registerable,Link: page,CLAUDE.md (Repository: GitAlboBis/Portfolio),113,Hosted app name,portfolio-jet-eta-24.vercel.app
+Protected by Bloom,Command: missing package,CLAUDE.md (Repository: papadopouloskyriakos/agentic-chatops),106,npm package,n8n-as-code
+Registerable,Link: page,.claude/commands/status.md (Repository: sonpiaz/evox),104,Hosted app name,evox-ten.vercel.app
+Registerable,Link: page,.cursorrules (Repository: vincanger/envelope-budgeting-test),102,Domain,wasp-lang.com
+Protected by Bloom,Command: local package (the repository itself),shared/agents/AGENTS.md (Repository: Amet13/overfull),101,npm package,overfull
+Protected by Bloom,Command: local package (the repository itself),templates/paper/AGENTS.md (Repository: Amet13/overfull),101,npm package,overfull
+Protected by Bloom,Command: local package (the repository itself),templates/thesis/AGENTS.md (Repository: Amet13/overfull),101,npm package,overfull
+Protected by Bloom,Command: missing package,AGENT.md (Repository: blitzdotdev/iPhone-mcp),99,npm package,blitz-ios-mcp
+Protected by Bloom,Command: missing package,CLAUDE.md (Repository: blitzdotdev/iPhone-mcp),99,npm package,blitz-ios-mcp
+Registerable,Link: page,.claude/agents/phase/ship-staging.md (Repository: marcusgoll/Spec-Flow),98,Hosted app name,auth-improvements-staging.vercel.app
+Protected by Bloom,Command: binary name is not a package,AGENTS.md (Repository: saberzero1/motions),98,npm package,cm-runtests
+Protected by Bloom,Command: local package (the repository itself),AGENTS.md (Repository: tuanductran/hr-skills),98,npm package,hr-skills
+Registerable,Link: page,packages/bnbchain-mcp/AGENTS.md (Repository: nirholas/crypto-vision),97,Hosted app name,bnbchain-mcp.vercel.app
+Registerable,Link: page,.github/copilot-instructions.md (Repository: quantmind/ccy),97,Domain,ccy.quantmid.com
+Registerable,Link: page,.github/copilot-instructions.md (Repository: SamErde/PSPreworkout),94,Domain,conventional-emoji-commits.site
+Registerable,Link: API endpoint,WARP.md (Repository: simovilab/infobus-mcp),94,Domain,infobus.bucr.digital
+Protected by Bloom,Command: binary name is not a package,viewer/AGENTS.md (Repository: GenesisAgentInfra/genesis),92,npm package,graphical-install
+Protected by Bloom,Command: local package (the repository itself),AGENTS.md (Repository: openaeon/OpenAEON),92,npm package,openaeon
+Protected by Bloom,Command: binary name is not a package,CLAUDE.md (Repository: hashfunction/MarkuprPlus),89,npm package,markuprx
+Registerable,"Command: missing repository, image or host",README.md (Repository: appboypov/pew-pew-plaza-packs),88,GitHub account,pew-pew-prompts/pew-pew-workspace
+Registerable,Link: page,.cursor/rules/javascript-injection.mdc (Repository: ivangrynenko/cursorrules),88,Hosted app name,nodegoat.herokuapp.com
+Registerable,Command: local package (the repository itself),CLAUDE.md (Repository: cryptosignalorg/crypto-ai-research),87,PyPI package,orinlab
+Registerable,Command: missing package,.claude/commands/graphify.md (Repository: flick-git-anhnv/Anhnv.AI.Claude),87,PyPI package,graphify
+Registerable,Command: missing package,CLAUDE.md (Repository: flick-git-anhnv/Anhnv.AI.Claude),87,PyPI package,graphify
+Registerable,Link: page,AGENTS.md (Repository: Edge-AI-HQ/proactive-assistant),84,Hosted app name,proactive-ai-reward-dashboard-dev.fly.dev
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/claude-code/CLAUDE.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-browser
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/claude-code/CLAUDE.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-convert
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/claude-code/CLAUDE.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-design
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/claude-code/CLAUDE.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-gui
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/claude-code/CLAUDE.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-orchestrate
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/claude-code/CLAUDE.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-remember
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/claude-code/CLAUDE.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-requirements
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/claude-code/CLAUDE.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-resolve
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/claude-code/CLAUDE.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-tasks
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/claude-code/CLAUDE.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-trace
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/claude-code/CLAUDE.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-validate
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/claude-code/CLAUDE.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-workflow
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/codex/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-browser
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/codex/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-convert
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/codex/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-design
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/codex/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-gui
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/codex/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-orchestrate
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/codex/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-remember
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/codex/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-requirements
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/codex/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-resolve
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/codex/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-tasks
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/codex/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-trace
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/codex/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-validate
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/codex/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-workflow
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/cursor/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-browser
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/cursor/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-convert
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/cursor/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-design
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/cursor/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-gui
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/cursor/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-orchestrate
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/cursor/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-remember
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/cursor/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-requirements
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/cursor/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-resolve
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/cursor/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-tasks
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/cursor/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-trace
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/cursor/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-validate
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/cursor/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-workflow
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/gemini-cli/GEMINI.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-browser
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/gemini-cli/GEMINI.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-convert
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/gemini-cli/GEMINI.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-design
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/gemini-cli/GEMINI.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-gui
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/gemini-cli/GEMINI.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-orchestrate
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/gemini-cli/GEMINI.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-remember
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/gemini-cli/GEMINI.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-requirements
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/gemini-cli/GEMINI.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-resolve
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/gemini-cli/GEMINI.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-tasks
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/gemini-cli/GEMINI.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-trace
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/gemini-cli/GEMINI.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-validate
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/gemini-cli/GEMINI.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-workflow
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/github-copilot/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-analyze
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/github-copilot/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-browser
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/github-copilot/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-change
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/github-copilot/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-convert
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/github-copilot/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-design
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/github-copilot/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-gaps
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/github-copilot/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-gui
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/github-copilot/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-init
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/github-copilot/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-onboard
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/github-copilot/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-orchestrate
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/github-copilot/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-remember
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/github-copilot/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-requirements
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/github-copilot/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-resolve
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/github-copilot/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-share
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/github-copilot/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-sync
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/github-copilot/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-tasks
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/github-copilot/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-trace
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/github-copilot/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-validate
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/github-copilot/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-workflow
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/qwen-code/QWEN.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-browser
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/qwen-code/QWEN.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-convert
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/qwen-code/QWEN.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-design
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/qwen-code/QWEN.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-gui
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/qwen-code/QWEN.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-orchestrate
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/qwen-code/QWEN.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-remember
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/qwen-code/QWEN.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-requirements
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/qwen-code/QWEN.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-resolve
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/qwen-code/QWEN.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-tasks
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/qwen-code/QWEN.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-trace
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/qwen-code/QWEN.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-validate
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/qwen-code/QWEN.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-workflow
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/windsurf/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-browser
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/windsurf/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-convert
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/windsurf/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-design
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/windsurf/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-gui
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/windsurf/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-orchestrate
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/windsurf/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-remember
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/windsurf/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-requirements
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/windsurf/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-resolve
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/windsurf/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-tasks
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/windsurf/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-trace
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/windsurf/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-validate
+Protected by Bloom,Command: local package (the repository itself),src/templates/agents/windsurf/AGENTS.md (Repository: nahisaho/MUSUBI),81,npm package,musubi-workflow
+Protected by Bloom,Command: binary name is not a package,AGENTS.md (Repository: simeonradivoev/gameflow-deck),81,npm package,gameflow-build
+Protected by Bloom,Command: local package (the repository itself),AGENTS.md (Repository: G12789/mcp-quickstart),80,npm package,mcp-quickstart
+Registerable,Link: page,CLAUDE.md (Repository: kivo360/OmoiOS),80,Hosted app name,landing-pages-automation-workz.vercel.app
+Registerable,Link: page,CLAUDE.md (Repository: kivo360/OmoiOS),80,Hosted app name,omoi-os.vercel.app
+Registerable,Link: page,CLAUDE.md (Repository: k8s-lynq/lynq),78,GitHub Pages site,kubernetes-tenants.github.io
+Registerable,Command: local package (the repository itself),AGENTS.md (Repository: kumanday/media-tooling),78,PyPI package,media-tooling
+Registerable,Link: page,plugins/opencode/brainctl/AGENTS.md (Repository: TSchonleber/brainctl),78,Domain,brainctl.ai
+Registerable,Link: page,more_examples/mesh_convergence/AGENTS.md (Repository: VolkerMuehlhaus/gds2palace_ihp_sg13g2),77,Domain,awspalace.org
+Registerable,Command: missing package,.claude/commands/amplihack/remote.md (Repository: rysweet/amplihack),76,PyPI package,azlin
+Protected by Bloom,Command: binary name is not a package,packages/Forge/CLAUDE.md (Repository: datagrok-ai/public),75,npm package,grok-bdd
+Protected by Bloom,Command: binary name is not a package,CLAUDE.md (Repository: OutSystems/outsystems-ui),75,npm package,build-tokens
+Registerable,Link: page,AGENTS.md (Repository: tomblomfield/voicemail),74,Hosted app name,voice-email-production.up.railway.app
+Registerable,Link: page,CLAUDE.md (Repository: tomblomfield/voicemail),74,Hosted app name,voice-email-production.up.railway.app
+Registerable,Link: page,CLAUDE.md (Repository: OpenPCB-app/OpenPCB),68,Domain,openpcb.dev
+Registerable,Link: page,.claude/commands/test-mcp.md (Repository: opensesh/OS_design-directory),68,Hosted app name,bos-3-0.vercel.app
+Registerable,Command: local package (the repository itself),.cursor/rules/project-structure.md (Repository: raw-labs/mxcp),68,PyPI package,mxcp-sdk
+Registerable,Command: local package (the repository itself),.cursor/rules/project-structure.md (Repository: raw-labs/mxcp),68,PyPI package,mxcp-server
+Protected by Bloom,Command: local package (the repository itself),AGENTS.md (Repository: Rede-ENois/enois-frontend),68,npm package,@rede-enois/design-system
+Protected by Bloom,Command: local package (the repository itself),AGENTS.md (Repository: verygoodplugins/mcp-automem),68,npm package,mcp-automem
+Registerable,Link: page,.github/copilot-instructions.md (Repository: cherryhoax/DiscoLauncher),67,Domain,editor.discolauncher.org
+Registerable,Link: page,.github/copilot-instructions.md (Repository: haoict/SimpleTerminal),67,Hosted app name,simple-terminal-psi.vercel.app
+Registerable,Command: local package (the repository itself),CLAUDE.md (Repository: sokrypton/localfold),63,PyPI package,localfold
+Protected by Bloom,Command: binary name is not a package,AGENTS.md (Repository: TYPO3/TYPO3.Icons),63,npm package,soul-check
+Registerable,Link: page,.github/copilot-instructions.md (Repository: elbruno/ElBruno.MarkItDotNet),62,Domain,inthelabs.dev
+Registerable,Command: local package (the repository itself),CLAUDE.md (Repository: Daylily-Huang/ScholarFlow),61,PyPI package,scholarflow
+Registerable,Command: local package (the repository itself),.github/copilot-instructions.md (Repository: sonic-net/sonic-platform-common),61,PyPI package,sonic-platform-common
+Registerable,Link: API endpoint,AGENTS.md (Repository: srozemuller/IntuneAssistant),61,Domain,api.intune-assistant.cloud
+Registerable,Link: page,.cursor/rules/general-rule.mdc (Repository: vinhnx/vtchat),60,Hosted app name,vtchat.fly.dev
+Registerable,Link: page,.github/copilot-instructions.md (Repository: vinhnx/vtchat),60,Hosted app name,vtchat.fly.dev
+Registerable,Link: page,.github/instructions/general.instructions.md (Repository: vinhnx/vtchat),60,Hosted app name,vtchat.fly.dev
+Registerable,Link: page,AGENTS.md (Repository: vinhnx/vtchat),60,Hosted app name,vtchat.fly.dev
+Registerable,Link: page,CLAUDE.md (Repository: vinhnx/vtchat),60,Hosted app name,vtchat.fly.dev
+Registerable,Link: page,AGENTS.md (Repository: andy-shady-org/netbox-security),59,Domain,strawberry-graphql.com
+Protected by Bloom,Command: binary name is not a package,AGENTS.md (Repository: abap2UI5/samples),58,npm package,abaplint
+Registerable,Link: page,laowang-purge/AGENTS.md (Repository: hffjjfjfqcxkxjxj-glitch/laowang-pojia),58,GitHub Pages site,laowang-pojia.github.io
+Registerable,Link: page,.github/copilot-instructions.md (Repository: quantmind/quantflow),58,Domain,quantflow.quantmid.com
+Protected by Bloom,Command: binary name is not a package,AGENTS.md (Repository: fredgis/FabricAtlas),55,npm package,rayfin
+Protected by Bloom,Command: local package (the repository itself),AGENT.md (Repository: Nozzi2455/fishtalk),54,npm package,fishtalk
+Registerable,"Command: missing repository, image or host",CLAUDE.md (Repository: waldzellai/clearthought-onepointfive),54,Docker Hub namespace,waldzellai/clear-thought
+Protected by Bloom,Command: missing package,AGENTS.md (Repository: amanning3390/hermeshub),53,npm package,@hermeshub/ard-capabilities
+Protected by Bloom,Command: binary name is not a package,AGENTS.md (Repository: push-based/ai-life-performance-coach),53,npm package,reasonry
+Protected by Bloom,Command: binary name is not a package,reasonry/source/initiatives/ai-coach/AGENTS.md (Repository: push-based/ai-life-performance-coach),53,npm package,reasonry
+Registerable,Command: local package (the repository itself),AGENTS.md (Repository: PyDevices/pydevices-examples),53,PyPI package,pydevices-lvgl
+Registerable,"Command: missing repository, image or host",AGENTS.md (Repository: agent-diff-bench/agent-diff),52,Hosted app name,api.agentdiff.dev
+Registerable,Link: page,AGENTS.md (Repository: block-core/angor),52,Domain,thunderhub.thedude.cloud
+Registerable,Link: page,CLAUDE.md (Repository: cossui-svelte/cossui-svelte),52,Domain,cossui.com
