@@ -38,6 +38,7 @@ in the first 48 hours** of being published — a measure of how blindly these re
 |---|---|---|
 | **Agent skills** (`SKILL.md` + bundled scripts/manifests) | [`skill-rotsquatting/`](./skill-rotsquatting/) | Published — 11,830 flagged references |
 | **Agent instruction files** (`AGENTS.md`, `CLAUDE.md`, editor rules) | [`instructed-to-fail/`](./instructed-to-fail/) | Published — 276 flagged references |
+| **Vibe-coded apps** (Lovable, Base44, Bolt, Vercel, …) | [`dibs-on-the-vibes/`](./dibs-on-the-vibes/) | Published — 566 flagged references |
 
 More surfaces from the research will be rolled out here over time.
 
