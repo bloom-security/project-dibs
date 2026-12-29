@@ -13,7 +13,7 @@ opens the repository installs whatever is published under it.
 An instruction file has to be interpreted by an agent before anything runs. Configuration is
 applied by the tool directly.
 
-📖 **Read the write-up:** https://bloom.security/blog/over-extended
+📖 **Read the write-up:** https://bloom.security/blog/rotsquatting-ide-supply-chain-risks
 
 ## The numbers
 
